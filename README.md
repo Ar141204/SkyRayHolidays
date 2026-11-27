@@ -226,7 +226,8 @@ npm run dev:mobile
 
 ## Contributors & Credits
 
-- **Lead Engineer & Contributor**: [Ar141204](https://github.com/Ar141204)
+- **Lead Engineer & Project Author**: [Ar141204](https://github.com/Ar141204)
+- **Contributor**: [FIRNAAS-AHSAN-R](https://github.com/FIRNAAS-AHSAN-R) (FIRNAAS AHSAN R)
 - **Client Organization**: [SkyRay Holidays](https://github.com/SkyRayHolidays)
 - **Client Repository**: [SkyRayHolidays/SkyRayHolidays](https://github.com/SkyRayHolidays/SkyRayHolidays.git)
 
